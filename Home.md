@@ -1,6 +1,6 @@
 Welcome to the BBB_MPU9250 wiki!
 
-MPU9250 is a 9-aixs sensor (3 aixs Gyroscope, 3 aixs Accelerometer, 3 aixs magnetometer) manufactured by InvenSense.
+MPU9250 is a 9-axes sensor (3 axes Gyroscope, 3 axes Accelerometer, 3 aixs magnetometer) manufactured by InvenSense.
 
 Product description: http://www.invensense.com/products/motion-tracking/9-axis/
 
